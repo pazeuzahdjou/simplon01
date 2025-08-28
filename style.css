@@ -1,0 +1,23 @@
+
+        /* On utilise TailwindCSS pour le style, mais on peut ajouter du CSS personnalisé ici si besoin */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Style pour la transition de couleur */
+        .color-transition {
+            transition: background-color 0.5s ease, color 0.5s ease;
+        }
+        /* Style pour l'élément caché */
+        .hidden-element {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+        .visible-element {
+            display: block;
+            opacity: 1;
+        }
+   

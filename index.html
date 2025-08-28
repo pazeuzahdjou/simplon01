@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le codeur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- En-tête du site -->
+    <header id="main-header" class="bg-white shadow-md p-4 text-center color-transition">
+        <h1 class="text-4xl font-bold text-amber-800">Les codeurs</h1>
+        <p class="text-lg text-gray-600">Le point de rencontre entre les amis dev.</p>
+    </header>
+
+    <!-- Navigation principale -->
+    <nav class="bg-green-800 text-white sticky top-0 z-10">
+        <ul class="flex justify-center space-x-8 p-3">
+            <li><a href="#accueil" class="hover:text-amber-200">Accueil</a></li>
+            <li><a href="#services" class="hover:text-amber-200">Nos Cafés</a></li>
+            <li><a href="#contact" class="hover:text-amber-200">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenu principal -->
+    <main class="container mx-auto p-6">
+
+        <!-- Section Accueil -->
+        <section id="accueil" class="text-center my-12">
+            <h2 class="text-3xl font-bold mb-4">Bienvenue au Club des codeurs!</h2>
+            <p class="max-w-2xl mx-auto mb-6">
+                Ici, nous codons avec passion et nous servons du café avec amour. Que vous soyez développeur, designer ou simple amateur de bon café, vous trouverez votre bonheur.
+            </p>
+            <button id="color-change-btn" class="bg-amber-600 text-white font-bold py-2 px-4 rounded-full hover:bg-amber-700 transition-colors">
+                Changer le thème !
+            </button>
+        </section>
+
+        <!-- Section Services -->
+        <section id="services" class="my-12">
+            <h2 class="text-3xl font-bold text-center mb-8">Nos Spécialités</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Carte produit 1 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <h3 class="text-2xl font-bold mb-2">coder en dur</h3>
+                    <p>Ici nous codons en dur avec des outils modernes pure pour debugger vos journées les plus intenses.</p>
+                </div>
+                <!-- Carte produit 2 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <h3 class="text-2xl font-bold mb-2">Le vrai Frontend</h3>
+                    <p>Avec des differentes tech comme HTML5, CSS3,JavaScript et Reac JS .Aussi beau que bon.</p>
+                </div>
+                <!-- Carte produit 3 -->
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <h3 class="text-2xl font-bold mb-2">Le vrai Backend</h3>
+                    <p>Robuste, chocolaté et puissant. La force tranquille derrière chaque projet. Nous avons des differentes tech comme Node.js, Django, etc..</p>
+                </div>
+            </div>
+            <div class="text-center mt-8">
+                <button id="toggle-offer-btn" class="bg-gray-700 text-white font-bold py-2 px-4 rounded-full hover:bg-gray-800 transition-colors">
+                    Afficher l'offre du jour
+                </button>
+                <div id="daily-offer" class="hidden-element bg-amber-100 border-l-4 border-amber-500 text-amber-700 p-4 mt-4 rounded-md shadow-md max-w-md mx-auto">
+                    <p class="font-bold">Offre Spéciale Développeur !</p>
+                    <p>Aujourd'hui, pour tout achat d'un café, une ligne de code vous est offerte. Demandez votre "Hello, World!" au barista.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact" class="my-12 bg-white p-8 rounded-lg shadow-lg">
+            <h2 class="text-3xl font-bold text-center mb-6">Contactez-nous</h2>
+            <form class="max-w-lg mx-auto">
+                <div class="mb-4">
+                    <label for="name" class="block text-gray-700 font-bold mb-2">Nom</label>
+                    <input type="text" id="name" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="Votre nom">
+                </div>
+                <div class="mb-4">
+                    <label for="email" class="block text-gray-700 font-bold mb-2">Email</label>
+                    <input type="email" id="email" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="votre.email@example.com">
+                </div>
+                <div class="mb-6">
+                    <label for="message" class="block text-gray-700 font-bold mb-2">Message</label>
+                    <textarea id="message" rows="4" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="Votre message..."></textarea>
+                </div>
+                <div class="text-center">
+                    <button id="submit-btn" type="button" class="bg-amber-800 text-white font-bold py-2 px-4 rounded-full hover:bg-amber-900 transition-colors">
+                        Envoyer
+                    </button>
+                </div>
+            </form>
+            <div id="feedback-message" class="hidden-element text-center mt-4 text-green-600 font-bold"></div>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="bg-gray-800 text-white text-center p-4 mt-8">
+        <p>&copy; 2024 Le Café Coder. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js">
+       
+    </script>
+
+</body>
+</html>
